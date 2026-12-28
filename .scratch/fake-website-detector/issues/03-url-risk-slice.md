@@ -4,10 +4,10 @@
 
 **Blocked by:** 02: Safe retrieval vertical slice
 
-**Status:** ready-for-agent
+**Status:** completed
 
-- [ ] The submitted URL flows through the web app, worker, URL signal analysis, aggregation, and result view.
-- [ ] Explainable domain and redirect indicators contribute to the returned category.
-- [ ] A benign fixture returns `No strong indicators found` and never uses “safe.”
-- [ ] Weak or conflicting evidence returns `Unknown`.
-- [ ] End-to-end fixtures verify URL evidence, label selection, and displayed next steps.
+- [x] The submitted URL flows through the web app, worker, URL signal analysis, aggregation, and result view.
+- [x] Explainable domain and redirect indicators contribute to the returned category.
+- [x] A benign fixture returns `No strong indicators found` and never uses “safe.”
+- [x] Weak or conflicting evidence returns `Unknown`.
+- [x] End-to-end fixtures verify URL evidence, label selection, and displayed next steps.

@@ -1,0 +1,6 @@
+{
+  "source": "Controlled threat feed fixture",
+  "detailUrl": "https://fixtures.example/threat-feed/login.example",
+  "freshUntil": "2099-12-31T23:59:59Z",
+  "hostnames": ["127.0.0.1"]
+}

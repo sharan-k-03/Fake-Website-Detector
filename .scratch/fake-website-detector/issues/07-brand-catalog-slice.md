@@ -4,10 +4,10 @@
 
 **Blocked by:** 06: Screenshot vertical slice
 
-**Status:** ready-for-agent
+**Status:** completed
 
-- [ ] The worker compares URL, page, and screenshot evidence against the starter brand catalog.
-- [ ] Supported and unsupported brand coverage is visible in the web result.
-- [ ] Unsupported brands and insufficient evidence return `Unknown` with a clear explanation.
-- [ ] Catalog updates follow a documented curation process.
-- [ ] End-to-end tests cover supported-brand matching and unsupported-brand fallback.
+- [x] The worker compares URL, page, and screenshot evidence against the starter brand catalog.
+- [x] Supported and unsupported brand coverage is visible in the web result.
+- [x] Unsupported brands and insufficient evidence return `Unknown` with a clear explanation.
+- [x] Catalog updates follow a documented curation process.
+- [x] End-to-end tests cover supported-brand matching and unsupported-brand fallback.

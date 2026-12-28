@@ -1,0 +1,10 @@
+[
+  {
+    "id": "benign-known-domain",
+    "category": "No strong indicators found"
+  },
+  {
+    "id": "benign-fetch-limitation",
+    "category": "Unknown"
+  }
+]

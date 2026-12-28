@@ -4,10 +4,10 @@
 
 **Blocked by:** 03: URL risk vertical slice
 
-**Status:** ready-for-agent
+**Status:** completed
 
-- [ ] A documented replaceable feed adapter loads a controlled feed fixture and returns source evidence.
-- [ ] Feed match evidence travels through aggregation into the submitted result.
-- [ ] Missing, stale, or failed feed coverage falls back conservatively.
-- [ ] Candidate feed terms, freshness, attribution, and coverage are documented.
-- [ ] End-to-end tests cover a feed match and feed failure or no-match result.
+- [x] A documented replaceable feed adapter loads a controlled feed fixture and returns source evidence.
+- [x] Feed match evidence travels through aggregation into the submitted result.
+- [x] Missing, stale, or failed feed coverage falls back conservatively.
+- [x] Candidate feed terms, freshness, attribution, and coverage are documented.
+- [x] End-to-end tests cover a feed match and unit feed failure or no-match coverage is retained.
