@@ -1,14 +1,15 @@
-export type RiskCategory =
-  | "High risk"
-  | "Suspicious"
-  | "No strong indicators found"
-  | "Unknown";
+export const RISK_CATEGORIES = [
+  "High risk",
+  "Suspicious",
+  "No strong indicators found",
+  "Unknown",
+] as const;
 
-export function selectRiskCategory(signals: {
-  threatFeedMatch: boolean;
-  suspiciousSignals: number;
-}): RiskCategory {
-  if (signals.threatFeedMatch) return "High risk";
-  if (signals.suspiciousSignals > 0) return "Suspicious";
-  return "Unknown";
+export type RiskCategory = (typeof RISK_CATEGORIES)[number];
+
+export function isRiskCategory(value: unknown): value is RiskCategory {
+  return (
+    typeof value === "string" &&
+    (RISK_CATEGORIES as readonly string[]).includes(value)
+  );
 }

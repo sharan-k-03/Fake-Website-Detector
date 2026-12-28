@@ -1,0 +1,10 @@
+[
+  {
+    "id": "malicious-feed-match",
+    "category": "High risk"
+  },
+  {
+    "id": "malicious-impersonation",
+    "category": "Suspicious"
+  }
+]

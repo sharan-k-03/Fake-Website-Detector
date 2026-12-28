@@ -1,0 +1,5 @@
+{
+  "source": "Controlled substring-decoy threat feed",
+  "freshUntil": "2099-12-31T23:59:59Z",
+  "hostnames": ["127.0.0"]
+}

@@ -4,10 +4,10 @@
 
 **Blocked by:** 07: Brand catalog vertical slice
 
-**Status:** ready-for-agent
+**Status:** completed
 
-- [ ] The invite gate protects the web interface and every scan endpoint.
-- [ ] The web and isolated worker are deployed separately with restricted worker egress.
-- [ ] URL paths and query strings are redacted from application, proxy, and error logs.
-- [ ] Submitted URLs, screenshots, response bodies, and per-scan results are discarded after use.
-- [ ] Deployed end-to-end tests verify unauthorized access, privacy cleanup, and a successful gated scan.
+- [x] The invite gate protects the web interface and every scan endpoint.
+- [x] The web and isolated worker are deployed separately with restricted worker egress.
+- [x] URL paths and query strings are redacted from application, proxy, and error logs.
+- [x] Submitted URLs, screenshots, response bodies, and per-scan results are discarded after use.
+- [x] Deployed end-to-end tests verify unauthorized access, privacy cleanup, and a successful gated scan.

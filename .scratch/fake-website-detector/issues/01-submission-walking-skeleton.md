@@ -4,11 +4,11 @@
 
 **Blocked by:** None (can start immediately)
 
-**Status:** ready-for-agent
+**Status:** completed
 
-- [ ] The web form accepts one HTTP or HTTPS URL and validates it before submission.
-- [ ] The submission reaches a separately running worker through a documented request/response contract.
-- [ ] The worker retrieves a controlled fixture URL with strict timeout and response-size limits.
-- [ ] The web result view renders `Unknown` with evidence and next steps.
-- [ ] Malformed URLs are rejected at the form boundary and covered by an end-to-end test.
-- [ ] Temporary scan data is removed after success and failure.
+- [x] The web form accepts one HTTP or HTTPS URL and validates it before submission.
+- [x] The submission reaches a separately running worker through a documented request/response contract.
+- [x] The worker retrieves a controlled fixture URL with strict timeout and response-size limits.
+- [x] The web result view renders `Unknown` with evidence and next steps.
+- [x] Malformed URLs are rejected at the form boundary and covered by an end-to-end test.
+- [x] Temporary scan data is removed after success and failure.

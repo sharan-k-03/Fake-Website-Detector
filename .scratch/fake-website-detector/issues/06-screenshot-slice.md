@@ -4,10 +4,10 @@
 
 **Blocked by:** 05: Page signal vertical slice
 
-**Status:** ready-for-agent
+**Status:** completed
 
-- [ ] The form validates file type and size before the request reaches the worker.
-- [ ] The worker validates file contents and runs bounded OCR or supported screenshot signals.
-- [ ] Screenshot evidence, or an OCR-failure `Unknown` explanation, appears in the result view.
-- [ ] Oversized, malformed, or unsupported files are rejected by the complete submission flow.
-- [ ] End-to-end tests cover valid, invalid, and OCR-failure scans.
+- [x] The form validates file type and size before the request reaches the worker.
+- [x] The worker validates file contents and runs bounded OCR or supported screenshot signals.
+- [x] Screenshot evidence, or an OCR-failure `Unknown` explanation, appears in the result view.
+- [x] Oversized, malformed, or unsupported files are rejected by the complete submission flow.
+- [x] End-to-end tests cover valid, invalid, and OCR-failure scans.

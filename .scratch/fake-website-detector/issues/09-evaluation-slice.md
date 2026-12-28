@@ -4,10 +4,10 @@
 
 **Blocked by:** 08: Privacy and invite-gated deployment slice
 
-**Status:** ready-for-agent
+**Status:** completed
 
-- [ ] The user flow covers the form, remote-processing notice, processing state, evidence, next steps, and `Unknown`.
-- [ ] The interface states brand, language, and detection limitations without a “safe” verdict.
-- [ ] Separate benign and known-malicious fixture sets produce false-positive and false-negative measurements.
-- [ ] Threshold tuning is conservative and produces documented limitations.
-- [ ] Manual accessibility and usability checks pass for the complete scan flow.
+- [x] The user flow covers the form, remote-processing notice, processing state, evidence, next steps, and `Unknown`.
+- [x] The interface states brand, language, and detection limitations without a “safe” verdict.
+- [x] Separate benign and known-malicious fixture sets produce false-positive and false-negative measurements.
+- [x] Threshold tuning is conservative and produces documented limitations.
+- [x] Manual accessibility and usability checks pass for the complete scan flow.

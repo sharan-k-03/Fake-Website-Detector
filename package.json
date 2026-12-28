@@ -2,9 +2,14 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "tsx --test tests/**/*.test.ts"
+    "test": "tsx --test tests/**/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "check:pilot": "tsx src/pilot-readiness.ts",
+    "start:web": "tsx src/web-server.ts",
+    "start:worker": "python worker/worker.py"
   },
   "devDependencies": {
+    "@types/node": "^26.6.12",
     "tsx": "^4.20.6",
     "typescript": "^5.9.3"
   }

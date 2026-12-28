@@ -1,0 +1,6 @@
+.git
+.scratch
+.agents
+node_modules
+tests
+docs

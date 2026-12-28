@@ -4,10 +4,10 @@
 
 **Blocked by:** 01: Submission walking skeleton
 
-**Status:** ready-for-agent
+**Status:** completed
 
-- [ ] The form, worker contract, and result view all handle a completed, failed, and blocked retrieval consistently.
-- [ ] Private, loopback, link-local, and cloud-metadata targets are rejected before retrieval.
-- [ ] Redirect targets are re-validated and returned as evidence or `Unknown`.
-- [ ] Time, redirect, response-size, concurrency, and cleanup limits are enforced through integration tests.
-- [ ] Fetch failures display `Unknown` with practical next steps rather than an error stack or safety claim.
+- [x] The form, worker contract, and result view all handle a completed, failed, and blocked retrieval consistently.
+- [x] Private, loopback, link-local, and cloud-metadata targets are rejected before retrieval.
+- [x] Redirect targets are re-validated and returned as evidence or `Unknown`.
+- [x] Time, redirect, response-size, concurrency, and cleanup limits are enforced through integration tests.
+- [x] Fetch failures display `Unknown` with practical next steps rather than an error stack or safety claim.
